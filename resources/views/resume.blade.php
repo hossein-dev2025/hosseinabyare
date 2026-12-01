@@ -730,7 +730,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-right">
 
                 <!-- Phone -->
-                <a href="tel:09XXXXXXXXX"
+                <a href="tel:09051612833"
                    class="bg-[#0d1012] border border-white/10 rounded-lg p-5 hover:border-[#c5a675]/50 transition">
                     <span class="text-[#c5a675] text-2xl">☎</span>
                     <span class="block text-gray-500 text-xs mt-4">شماره تماس</span>
