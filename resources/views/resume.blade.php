@@ -104,7 +104,7 @@
             ['name' => 'Tailwind CSS', 'icon' => 'tailwindcss/tailwindcss-original.svg'],
         ],
 
-        'url' => '#'
+        'url' => 'http://caffegreen.com'
     ],
 
     [
@@ -121,7 +121,7 @@
             ['name' => 'Tailwind CSS', 'icon' => 'tailwindcss/tailwindcss-original.svg'],
         ],
 
-        'url' => '#'
+        'url' => 'http://mrshimy.ir'
     ],
 
     [
@@ -138,7 +138,7 @@
             ['name' => 'Tailwind CSS', 'icon' => 'tailwindcss/tailwindcss-original.svg'],
         ],
 
-        'url' => '#'
+        'url' => 'http://rinteach.ir'
     ],
 
     [
@@ -155,7 +155,7 @@
             ['name' => 'Tailwind CSS', 'icon' => 'tailwindcss/tailwindcss-original.svg'],
         ],
 
-        'url' => '#'
+        'url' => 'http://sinthomme.com'
     ],
 ];
 
@@ -163,32 +163,38 @@
         [
             'name' => 'امیر رحمتی',
             'role' => 'فول استک',
-            'image' => 'amir.webp'
+            'image' => 'amir.webp',
+            'url' => 'http://rahmati-dev.ir'
         ],
         [
             'name' => 'محمد افتخاری',
             'role' => 'فول استک',
-            'image' => 'eftekhari.webp'
+            'image' => 'eftekhari.webp',
+            'url' => 'http://mreftekhari.ir'
         ],
         [
             'name' => 'مهدی بندعلی',
             'role' => 'فرانت کار',
-            'image' => 'mahdi.webp'
+            'image' => 'mahdi.webp',
+            'url' => 'http://mahdi-web.ir'
         ],
         [
             'name' => 'سبحان علی زاده',
             'role' => 'فرانت کار',
-            'image' => 'sobhan2.webp'
+            'image' => 'sobhan2.webp',
+            'url' => '#'
         ],
         [
             'name' => 'خانم خداقلی پور',
             'role' => 'فول استک',
-            'image' => 'eefbac04-a11f-4a11-a290-d9378f994a1c.png'
+            'image' => 'eefbac04-a11f-4a11-a290-d9378f994a1c.png',
+            'url' => 'http://aylardev.ir'
         ],
         [
             'name' => 'رضا فتح زاده',
             'role' => 'فرانت کار',
-            'image' => 'IMG_20250715_191732_243.webp'
+            'image' => 'IMG_20250715_191732_243.webp',
+            'url' => '#'
         ],
     ];
 @endphp
@@ -400,7 +406,7 @@
 
             <div class="h-[320px] md:h-[390px] rounded-lg overflow-hidden border border-white/10 reveal">
                 <img
-                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                    src="{{asset('assets/image/db3665f1-f571-4f8f-9a5f-c05bd3a6f3ed.png')}}?w=1000"
                     alt="فضای کاری"
                     class="w-full h-full object-cover hover:scale-105 transition duration-700"
                     loading="lazy"
@@ -610,7 +616,7 @@
 
                 @foreach($team as $member)
 
-                    <div class="bg-[#111518] border border-white/[0.07] rounded-lg p-6 text-center hover:-translate-y-2 hover:border-[#c5a675]/40 transition duration-300 reveal">
+                    <a href="{{$member['url']}}" class="bg-[#111518] border border-white/[0.07] rounded-lg p-6 text-center hover:-translate-y-2 hover:border-[#c5a675]/40 transition duration-300 reveal">
 
                         <div class="w-24 h-24 mx-auto mb-5 rounded-full p-[3px] border border-[#c5a675]/50">
                             <img
@@ -629,7 +635,7 @@
                             {{ $member['role'] }}
                         </p>
 
-                    </div>
+                    </a>
 
                 @endforeach
 
